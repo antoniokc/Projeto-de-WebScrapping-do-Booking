@@ -1,0 +1,7 @@
+perfil_playwright_temp/
+.playwright_profile/
+*.html
+__pycache__/
+*.pyc
+.env
+data/raw/
